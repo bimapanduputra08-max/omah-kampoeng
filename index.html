@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omah Kampoeng Salatiga — Penginapan Butik & Keluarga</title>
+<meta name="description" content="Omah Kampoeng Salatiga — penginapan butik bergaya kampung Jawa. Google 4.9★ dari 807+ tamu. Traveloka 9.2. Reservasi via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&family=Tenor+Sans&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1C1714;--ink-mid:#3D3028;--ink-light:#6B5849;
+  --cream:#F5EFE4;--cream-dk:#EDE4D6;--parch:#FAF6F0;--white:#FDFBF8;
+  --terr:#B5612E;--terr-dk:#964E24;--terr-lt:#D4804F;
+  --gold:#A8854A;--gold-lt:#C9A96E;
+  --moss:#3E5440;--moss-lt:#536E55;
+  --fd:'Cormorant Garamond',Georgia,serif;
+  --fb:'Jost',sans-serif;--fl:'Tenor Sans',sans-serif;
+  --es:cubic-bezier(.25,.46,.45,.94);--espring:cubic-bezier(.34,1.56,.64,1);
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden;max-width:100%}
+body{font-family:var(--fb);background:var(--white);color:var(--ink);overflow-x:hidden;max-width:100%;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+button{border:none;cursor:pointer;font-family:inherit}
+section,.avbar,.trust,.stats,.ota,footer,.about,.loc,.gal,.rev,.rooms,.features,.cta{max-width:100%;box-sizing:border-box}
+
+/* UTIL */
+.lbl{font-family:var(--fl);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terr);display:block;margin-bottom:14px}
+.hd{font-family:var(--fd);font-weight:400;line-height:1.1;letter-spacing:-.5px}
+.hd em{font-style:italic;color:var(--terr)}
+.bd{font-size:15px;line-height:1.85;color:var(--ink-light);font-weight:300}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--fl);font-size:12px;letter-spacing:2.5px;text-transform:uppercase;padding:15px 36px;border-radius:2px;transition:all .3s var(--es);cursor:pointer;position:relative;overflow:hidden}
+.btn-primary{background:var(--terr);color:var(--white);box-shadow:0 4px 20px rgba(181,97,46,.35)}
+.btn-primary:hover{background:var(--terr-dk);box-shadow:0 8px 32px rgba(181,97,46,.45);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:var(--white);border:1px solid rgba(253,251,248,.35)}
+.btn-outline:hover{background:rgba(253,251,248,.08);border-color:rgba(253,251,248,.65)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid rgba(28,23,20,.2);padding:13px 32px}
+.btn-ghost:hover{border-color:var(--terr);color:var(--terr);background:rgba(181,97,46,.04)}
+
+/* CUSTOM CURSOR */
+#cur{width:8px;height:8px;background:var(--terr);border-radius:50%;position:fixed;top:0;left:0;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:transform .1s,width .3s var(--espring),height .3s var(--espring);mix-blend-mode:multiply}
+#cur.x{width:36px;height:36px;background:rgba(181,97,46,.18);border:1px solid var(--terr)}
+
+/* NAV */
+#nav{position:fixed;top:0;left:0;right:0;z-index:500;height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 52px;transition:all .4s var(--es)}
+#nav.s{background:rgba(253,251,248,.97);backdrop-filter:blur(20px);box-shadow:0 1px 0 rgba(28,23,20,.07);height:64px}
+.nb{display:flex;flex-direction:column;gap:1px}
+.nb .n{font-family:var(--fd);font-size:21px;font-weight:500;color:var(--white);letter-spacing:-.3px;transition:color .4s}
+.nb .s2{font-family:var(--fl);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(253,251,248,.55);transition:color .4s}
+#nav.s .nb .n{color:var(--ink)}#nav.s .nb .s2{color:var(--ink-light)}
+.nl{display:flex;align-items:center;gap:36px;list-style:none}
+.nl a{font-family:var(--fl);font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(253,251,248,.75);transition:color .3s;position:relative}
+.nl a::after{content:'';position:absolute;bottom:-3px;left:0;right:0;height:1px;background:var(--terr);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--es)}
+.nl a:hover{color:var(--white)}.nl a:hover::after{transform:scaleX(1)}
+#nav.s .nl a{color:var(--ink-light)}#nav.s .nl a:hover{color:var(--ink)}
+.nbk{background:var(--terr)!important;color:var(--white)!important;padding:10px 24px;border-radius:2px;font-family:var(--fl)!important;font-size:11px!important;letter-spacing:2px!important;transition:background .3s!important}
+.nbk:hover{background:var(--terr-dk)!important}.nbk::after{display:none!important}
+.ntog{display:none;flex-direction:column;gap:5px;background:none;padding:4px}
+.ntog span{width:24px;height:1.5px;background:var(--white);transition:all .3s;display:block}
+#nav.s .ntog span{background:var(--ink)}
+
+/* MOBILE DRAWER */
+#drawer{position:fixed;inset:0;z-index:600;background:var(--ink);transform:translateX(100%);transition:transform .4s var(--es);display:flex;flex-direction:column;justify-content:center;padding:60px 48px}
+#drawer.open{transform:translateX(0)}
+.dc{position:absolute;top:28px;right:32px;font-family:var(--fl);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(245,239,228,.4);background:none;padding:8px}
+#drawer nav{display:flex;flex-direction:column;gap:28px}
+#drawer nav a{font-family:var(--fd);font-size:40px;font-weight:300;color:rgba(245,239,228,.6);transition:color .25s;display:block}
+#drawer nav a:hover{color:var(--cream)}
+.dca{margin-top:52px}
+
+/* HERO */
+.hero{height:100vh;min-height:700px;position:relative;overflow:hidden;display:flex;align-items:flex-end}
+.hslides{position:absolute;inset:0}
+.hslide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.2s var(--es);transform:scale(1.05)}
+.hslide.act{opacity:1;animation:kb 9s var(--es) forwards}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1)}}
+.hslide:nth-child(1){background-image:url('https://a0.muscache.com/im/pictures/hosting/Hosting-1053104889369317532/original/e4308ed7-357f-4652-94aa-ca33bbbcf6cb.jpeg')}
+.hslide:nth-child(2){background-image:url('https://a0.muscache.com/im/pictures/hosting/Hosting-1049165240034702108/original/24ccc3ff-117b-4ed9-8313-db9fad8b31c4.jpeg')}
+.hslide:nth-child(3){background-image:url('https://a0.muscache.com/im/pictures/hosting/Hosting-1053104889369317532/original/07b5a979-6ee5-43db-bcae-dc806f93cb86.jpeg')}
+.hslide:nth-child(4){background-image:url('https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA0OTE2NTI0MDAzNDcwMjEwOA%3D%3D/original/2d7ef162-3df6-4a0f-b03a-34d0c71e81b9.jpeg')}
+.hslide:nth-child(5){background-image:url('https://a0.muscache.com/im/pictures/hosting/Hosting-1053104889369317532/original/6042aef3-ef9f-4992-be3c-b95097f30d93.jpeg')}
+.hscrim{position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(28,23,20,.88) 0%,rgba(28,23,20,.25) 50%,rgba(28,23,20,.1) 100%)}
+.hgrain{position:absolute;inset:0;z-index:2;opacity:.04;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:180px}
+.hcnt{position:relative;z-index:3;width:100%;padding:0 80px 80px;display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.htxt{max-width:680px}
+.hey{display:inline-flex;align-items:center;gap:10px;margin-bottom:24px;opacity:0;animation:fu .8s .1s var(--es) forwards}
+.hey .ln{width:36px;height:1px;background:var(--terr-lt)}
+.hey span{font-family:var(--fl);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terr-lt)}
+.htit{font-family:var(--fd);font-size:clamp(52px,6.5vw,94px);font-weight:400;line-height:1.0;color:var(--cream);letter-spacing:-1.5px;opacity:0;animation:fu .9s .2s var(--es) forwards}
+.htit em{font-style:italic;color:var(--gold-lt)}
+.htit strong{font-weight:500;display:block}
+.hdesc{margin-top:20px;font-family:var(--fd);font-size:19px;font-style:italic;font-weight:300;color:rgba(245,239,228,.55);line-height:1.6;opacity:0;animation:fu .9s .35s var(--es) forwards}
+.hcta{margin-top:44px;display:flex;gap:16px;flex-wrap:wrap;opacity:0;animation:fu .9s .5s var(--es) forwards}
+.hsb{display:flex;flex-direction:column;gap:16px;align-items:flex-end;opacity:0;animation:fl2 .9s .6s var(--es) forwards;flex-shrink:0}
+.hrc{background:rgba(253,251,248,.1);backdrop-filter:blur(24px) saturate(1.4);border:1px solid rgba(253,251,248,.12);border-radius:4px;padding:18px 22px;text-align:center;min-width:148px}
+.hrc .sc{font-family:var(--fd);font-size:40px;font-weight:400;line-height:1;color:var(--cream)}
+.hrc .src{font-family:var(--fl);font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:rgba(245,239,228,.5);margin-top:6px}
+.hrc .vd{font-family:var(--fd);font-style:italic;font-size:14px;color:var(--gold-lt);margin-top:4px}
+.hdots{position:absolute;bottom:90px;left:80px;z-index:3;display:flex;gap:8px;align-items:center}
+.hdot{width:20px;height:2px;background:rgba(245,239,228,.3);border-radius:2px;cursor:pointer;transition:all .3s}
+.hdot.act{background:var(--terr-lt);width:40px}
+.hscroll{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:10px;opacity:0;animation:fu .8s 1.2s var(--es) forwards}
+.hscroll-txt{font-family:var(--fl);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(245,239,228,.35)}
+.hscroll-ln{width:1px;height:48px;background:linear-gradient(to bottom,rgba(245,239,228,.4),transparent);animation:sd 2.2s var(--es) infinite}
+@keyframes sd{0%{transform:scaleY(0);transform-origin:top;opacity:1}50%{transform:scaleY(1);transform-origin:top;opacity:1}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom;opacity:0}}
+@keyframes fu{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fl2{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:translateX(0)}}
+
+/* AVAIL BAR */
+.avbar{background:var(--white);border-bottom:1px solid rgba(28,23,20,.08);padding:0 80px;display:flex;align-items:stretch;box-shadow:0 4px 32px rgba(28,23,20,.07);width:100%;overflow:hidden}
+.avf{flex:1;padding:22px 28px;border-right:1px solid rgba(28,23,20,.07);display:flex;flex-direction:column;gap:4px;cursor:pointer;transition:background .25s}
+.avf:hover{background:rgba(181,97,46,.03)}
+.avf label{font-family:var(--fl);font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:var(--ink-light);pointer-events:none}
+.avf .vl{font-family:var(--fd);font-size:17px;font-weight:400;color:var(--ink)}
+.avbtn{padding:0 44px;background:var(--terr);color:var(--white);font-family:var(--fl);font-size:11px;letter-spacing:2.5px;text-transform:uppercase;flex-shrink:0;transition:background .3s;display:flex;align-items:center}
+.avbtn:hover{background:var(--terr-dk)}
+
+/* TRUST */
+.trust{background:var(--moss);padding:14px 80px;display:flex;align-items:center;width:100%;overflow:hidden}
+.titem{display:flex;align-items:center;gap:10px;flex:1;padding:0 20px;border-right:1px solid rgba(245,239,228,.12)}
+.titem:last-child{border-right:none}
+.tico{font-size:14px;flex-shrink:0}
+.ttxt{font-family:var(--fl);font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(245,239,228,.7)}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:1fr 1fr;min-height:700px}
+.avis{position:relative;overflow:hidden}
+.aimg{width:100%;height:100%;object-fit:cover;transition:transform 6s var(--es)}
+.avis:hover .aimg{transform:scale(1.04)}
+.aov{position:absolute;inset:0;background:linear-gradient(135deg,rgba(62,84,64,.3) 0%,transparent 60%)}
+.astat{position:absolute;bottom:48px;left:48px;background:var(--white);padding:28px 32px;border-radius:2px;box-shadow:0 8px 40px rgba(28,23,20,.15);min-width:200px}
+.astat-n{font-family:var(--fd);font-size:52px;font-weight:400;color:var(--terr);line-height:1}
+.astat-l{font-family:var(--fl);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--ink-light);margin-top:8px;display:block}
+.acnt{background:var(--cream);padding:100px 80px;display:flex;flex-direction:column;justify-content:center}
+.acnt .hd{font-size:clamp(40px,4vw,60px);color:var(--ink);margin-bottom:28px}
+.atags{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.atag{font-family:var(--fl);font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:8px 18px;border:1px solid rgba(28,23,20,.14);border-radius:100px;color:var(--ink-mid);transition:all .25s}
+.atag:hover{border-color:var(--terr);color:var(--terr);background:rgba(181,97,46,.04)}
+
+/* STATS */
+.stats{background:var(--ink);padding:64px 80px;display:grid;grid-template-columns:repeat(4,1fr);width:100%;overflow:hidden}
+.sitem{padding:0 40px;border-right:1px solid rgba(245,239,228,.08);text-align:center}
+.sitem:first-child{padding-left:0}.sitem:last-child{border-right:none}
+.snum{font-family:var(--fd);font-size:58px;font-weight:300;color:var(--cream);line-height:1}
+.snum span{color:var(--gold-lt);font-style:italic}
+.slbl{font-family:var(--fl);font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:rgba(245,239,228,.4);margin-top:12px;display:block}
+
+/* ROOMS */
+.rooms{background:var(--parch);padding:120px 80px}
+.rooms-hd{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:72px}
+.rooms-hd .hd{font-size:clamp(42px,4.5vw,64px);color:var(--ink)}
+.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.rc{background:var(--white);overflow:hidden;border-radius:2px;box-shadow:0 2px 20px rgba(28,23,20,.06);transition:transform .4s var(--es),box-shadow .4s var(--es)}
+.rc:hover{transform:translateY(-8px);box-shadow:0 24px 64px rgba(28,23,20,.12)}
+.riw{position:relative;overflow:hidden;aspect-ratio:4/3}
+.riw img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--es)}
+.rc:hover .riw img{transform:scale(1.07)}
+.rbadge{position:absolute;top:20px;left:20px;background:var(--terr);color:var(--white);font-family:var(--fl);font-size:9px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;border-radius:2px}
+.rbody{padding:32px}
+.rbody h3{font-family:var(--fd);font-size:26px;font-weight:400;color:var(--ink);margin-bottom:12px;letter-spacing:-.3px}
+.ramen{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.ra{font-family:var(--fl);font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-light);padding:5px 12px;background:var(--cream-dk);border-radius:100px}
+.rdiv{height:1px;background:rgba(28,23,20,.07);margin-bottom:24px}
+.rft{display:flex;align-items:center;justify-content:space-between}
+.rprice .from{font-family:var(--fl);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--ink-light);display:block}
+.rprice .amt{font-family:var(--fd);font-size:28px;font-weight:400;color:var(--terr);line-height:1.2}
+.rprice .ngt{font-family:var(--fl);font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-light)}
+.rbook{display:inline-flex;align-items:center;gap:8px;font-family:var(--fl);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--terr);padding:10px 0;border-bottom:1px solid currentColor;transition:all .25s;background:none}
+.rbook:hover{color:var(--terr-dk);gap:14px}
+
+/* FEATURES */
+.features{background:var(--white);padding:120px 80px}
+.fi-intro{max-width:560px;margin-bottom:80px}
+.fi-intro .hd{font-size:clamp(40px,4vw,58px);color:var(--ink);margin-bottom:20px}
+.fg{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(28,23,20,.07)}
+.fitem{background:var(--white);padding:48px 40px;transition:background .3s;position:relative}
+.fitem::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--terr);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--es)}
+.fitem:hover{background:var(--cream)}.fitem:hover::before{transform:scaleX(1)}
+.fico{font-size:28px;margin-bottom:20px}
+.fitem h4{font-family:var(--fd);font-size:20px;font-weight:400;color:var(--ink);margin-bottom:12px}
+.fitem p{font-size:14px;line-height:1.8;color:var(--ink-light);font-weight:300}
+
+/* GALLERY */
+.gal{background:var(--ink);padding:120px 80px}
+.gal-hd{margin-bottom:56px}
+.gal-hd .hd{font-size:clamp(40px,4vw,58px);color:var(--cream)}
+.gal-hd .lbl{color:var(--gold-lt)}
+.gal-hd p{color:rgba(245,239,228,.5);font-size:15px;font-weight:300;margin-top:12px;max-width:400px}
+.gg{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:repeat(3,220px);gap:12px}
+.gi{overflow:hidden;border-radius:2px;cursor:pointer;position:relative}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--es);filter:brightness(.88) saturate(.92)}
+.gi:hover img{transform:scale(1.08);filter:brightness(1) saturate(1.05)}
+.gi::after{content:'';position:absolute;inset:0;background:rgba(28,23,20,.22);transition:opacity .3s}
+.gi:hover::after{opacity:0}
+.gi:nth-child(1){grid-column:1/6;grid-row:1/3}
+.gi:nth-child(2){grid-column:6/9;grid-row:1/2}
+.gi:nth-child(3){grid-column:9/13;grid-row:1/2}
+.gi:nth-child(4){grid-column:6/10;grid-row:2/3}
+.gi:nth-child(5){grid-column:10/13;grid-row:2/3}
+.gi:nth-child(6){grid-column:1/5;grid-row:3/4}
+.gi:nth-child(7){grid-column:5/9;grid-row:3/4}
+.gi:nth-child(8){grid-column:9/13;grid-row:3/4}
+.gcnt{margin-top:32px;display:flex;align-items:center;justify-content:center;gap:16px}
+.gcnt span{font-family:var(--fl);font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:rgba(245,239,228,.35)}
+.gcnt a{font-family:var(--fl);font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold-lt);border-bottom:1px solid currentColor;padding-bottom:2px;transition:color .25s}
+.gcnt a:hover{color:var(--cream)}
+
+/* LIGHTBOX */
+#lb{position:fixed;inset:0;z-index:800;background:rgba(28,23,20,.97);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .35s}
+#lb.open{opacity:1;pointer-events:all}
+#lb img{max-width:90vw;max-height:90vh;object-fit:contain;transform:scale(.96);transition:transform .4s var(--espring)}
+#lb.open img{transform:scale(1)}
+.lbc{position:absolute;top:32px;right:40px;font-family:var(--fl);font-size:10px;letter-spacing:3px;text-transform:uppercase;color:rgba(245,239,228,.5);background:none;padding:8px;transition:color .2s}
+.lbc:hover{color:var(--cream)}
+
+/* REVIEWS */
+.rev{background:var(--cream);padding:120px 80px}
+.rev-top{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:80px}
+.rev-top .hd{font-size:clamp(40px,4vw,58px);color:var(--ink)}
+.or{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.or .big{font-family:var(--fd);font-size:72px;font-weight:300;color:var(--terr);line-height:1}
+.or .stars{color:var(--gold);font-size:18px;letter-spacing:3px}
+.or .cnt{font-family:var(--fl);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--ink-light)}
+.revg{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.rvc{background:var(--white);padding:40px;border-radius:2px;box-shadow:0 2px 20px rgba(28,23,20,.05);transition:transform .35s var(--es),box-shadow .35s;display:flex;flex-direction:column}
+.rvc:hover{transform:translateY(-5px);box-shadow:0 16px 48px rgba(28,23,20,.1)}
+.rvs{color:var(--gold);font-size:13px;letter-spacing:2px;margin-bottom:20px}
+.rvq{font-family:var(--fd);font-size:18px;line-height:1.7;font-style:italic;font-weight:300;color:var(--ink);flex:1;margin-bottom:28px}
+.rvq::before{content:'"';font-size:64px;line-height:.3;color:var(--terr);opacity:.2;display:block;margin-bottom:12px;font-family:var(--fd)}
+.rvm{display:flex;align-items:center;gap:14px}
+.rva{width:40px;height:40px;border-radius:50%;background:var(--terr);color:var(--white);display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:17px;font-weight:500;flex-shrink:0}
+.rvname{font-family:var(--fd);font-size:16px;font-weight:500;color:var(--ink);display:block}
+.rvsrc{font-family:var(--fl);font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-light);display:block;margin-top:2px}
+.rvpl{margin-left:auto;font-family:var(--fl);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--terr);border:1px solid rgba(181,97,46,.25);padding:4px 10px;border-radius:100px}
+
+/* LOCATION */
+.loc{display:grid;grid-template-columns:1fr 1fr;min-height:600px}
+.lmap{background:linear-gradient(rgba(62,84,64,.45),rgba(62,84,64,.45)),url('https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1200&auto=format&fit=crop&q=80') center/cover;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.lmap::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at center,transparent 30%,rgba(28,23,20,.28) 100%)}
+.mcw{position:relative;z-index:1;text-align:center}
+.mpin{font-size:36px;display:block;margin:0 auto 20px;animation:bp 2s var(--espring) infinite}
+@keyframes bp{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.linfo{background:var(--moss);padding:80px 72px;display:flex;flex-direction:column;justify-content:center}
+.linfo .lbl{color:rgba(245,239,228,.5)}
+.linfo .hd{font-size:clamp(36px,3.5vw,52px);color:var(--cream);margin-bottom:24px}
+.linfo p{color:rgba(245,239,228,.6);font-size:15px;line-height:1.85;font-weight:300;margin-bottom:40px}
+.nbl{list-style:none;display:flex;flex-direction:column;gap:16px;margin-bottom:48px}
+.nbi{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid rgba(245,239,228,.08)}
+.nbn{font-family:var(--fl);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(245,239,228,.7);display:flex;align-items:center;gap:10px}
+.nbn::before{content:'–';color:var(--terr-lt)}
+.nbd{font-family:var(--fd);font-style:italic;font-size:14px;color:rgba(245,239,228,.4)}
+
+/* OTA */
+.ota{background:var(--cream-dk);padding:60px 80px;display:flex;align-items:center;justify-content:space-between;gap:40px;width:100%;overflow:hidden}
+.ota-l .hd{font-size:28px;color:var(--ink);margin-bottom:8px}
+.ota-l p{font-size:14px;color:var(--ink-light);font-weight:300}
+.otal{display:flex;align-items:center;gap:36px;flex-wrap:wrap}
+.otai{font-family:var(--fd);font-size:20px;color:rgba(28,23,20,.3);transition:color .25s;font-weight:500}
+.otai:hover{color:var(--terr)}
+
+/* CTA */
+.cta{background:var(--ink);padding:120px 80px;text-align:center;position:relative;overflow:hidden}
+.cta-bg{position:absolute;inset:0;background:url('https://a0.muscache.com/im/pictures/hosting/Hosting-1053104889369317532/original/e4308ed7-357f-4652-94aa-ca33bbbcf6cb.jpeg') center/cover;opacity:.1;filter:blur(4px) saturate(.6)}
+.cta .lbl{color:var(--gold-lt);position:relative;z-index:1}
+.cta .hd{font-size:clamp(44px,5vw,76px);color:var(--cream);max-width:700px;margin:0 auto 16px;position:relative;z-index:1}
+.cta p{color:rgba(245,239,228,.5);font-size:16px;font-weight:300;max-width:480px;margin:0 auto 56px;position:relative;z-index:1}
+.cta-acts{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
+.cta-inf{display:flex;align-items:center;gap:48px;justify-content:center;flex-wrap:wrap;margin-top:56px;padding-top:56px;border-top:1px solid rgba(245,239,228,.08);position:relative;z-index:1}
+.ci .ilbl{font-family:var(--fl);font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:rgba(245,239,228,.3);display:block;margin-bottom:6px}
+.ci .ival{font-family:var(--fd);font-size:20px;font-weight:400;color:var(--cream)}
+
+/* FOOTER */
+footer{background:#120F0C;padding:80px 80px 40px}
+.ftop{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:56px;margin-bottom:72px}
+.fbr .ln{font-family:var(--fd);font-size:26px;font-weight:400;color:var(--cream);display:block;margin-bottom:2px}
+.fbr .sb{font-family:var(--fl);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--terr);display:block;margin-bottom:24px}
+.fbr p{font-size:14px;line-height:1.9;font-weight:300;color:rgba(245,239,228,.4);margin-bottom:28px}
+.fcts{display:flex;flex-direction:column;gap:10px}
+.fcts a{font-size:13px;color:rgba(245,239,228,.55);display:flex;align-items:flex-start;gap:10px;transition:color .25s;line-height:1.5}
+.fcts a:hover{color:var(--cream)}
+.fcol h5{font-family:var(--fl);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(245,239,228,.25);margin-bottom:24px}
+.fcol a{display:block;font-size:13px;font-weight:300;color:rgba(245,239,228,.5);margin-bottom:14px;transition:color .25s}
+.fcol a:hover{color:var(--cream)}
+.fbot{padding-top:40px;border-top:1px solid rgba(245,239,228,.06);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.fbot p{font-family:var(--fl);font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(245,239,228,.2)}
+
+/* WA */
+.wa{position:fixed;bottom:32px;right:32px;z-index:400;width:58px;height:58px;border-radius:50%;background:#25D366;color:var(--white);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 28px rgba(37,211,102,.4);transition:all .3s var(--espring);animation:wap .5s 1.5s var(--espring) both}
+.wa:hover{transform:scale(1.12);box-shadow:0 12px 40px rgba(37,211,102,.55)}
+@keyframes wap{from{transform:scale(0) rotate(-20deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+.watip{position:absolute;right:70px;top:50%;transform:translateY(-50%) translateX(4px);background:var(--ink);color:var(--cream);white-space:nowrap;font-family:var(--fl);font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:8px 16px;border-radius:2px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.wa:hover .watip{opacity:1;transform:translateY(-50%) translateX(0)}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .7s var(--es),transform .7s var(--es)}
+.rv.vis{opacity:1;transform:translateY(0)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1100px){
+  .rg{grid-template-columns:repeat(2,1fr)}
+  .fg{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .sitem{padding:40px;border-bottom:1px solid rgba(245,239,228,.08)}
+  .gg{grid-template-rows:repeat(4,200px)}
+  .gi:nth-child(1){grid-column:1/7;grid-row:1/3}
+  .gi:nth-child(2){grid-column:7/13;grid-row:1/2}
+  .gi:nth-child(3){grid-column:7/13;grid-row:2/3}
+  .gi:nth-child(4){grid-column:1/5;grid-row:3/4}
+  .gi:nth-child(5){grid-column:5/9;grid-row:3/4}
+  .gi:nth-child(6){grid-column:9/13;grid-row:3/4}
+  .gi:nth-child(7){grid-column:1/7;grid-row:4/5}
+  .gi:nth-child(8){grid-column:7/13;grid-row:4/5}
+}
+@media(max-width:860px){
+  #nav{padding:0 24px}
+  .nl-wrap{display:none}
+  .ntog{display:flex}
+  .hcnt{padding:0 24px 72px;flex-direction:column;align-items:flex-start}
+  .hsb{flex-direction:row}
+  .htit{font-size:clamp(40px,10vw,60px)}
+  .hdots{left:24px;bottom:80px}
+  .avbar{padding:0 24px;flex-wrap:wrap}
+  .avf{padding:16px;min-width:50%;flex:none;width:50%}
+  .avbtn{width:100%;justify-content:center;padding:20px}
+  .trust{padding:12px 24px;overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch}
+  .titem{min-width:auto;flex-shrink:0;padding:6px 16px;border-right:1px solid rgba(245,239,228,.12)}
+  .about{grid-template-columns:1fr}
+  .avis{min-height:50vw}
+  .acnt,.linfo{padding:64px 24px}
+  .rooms,.features,.gal,.rev,.cta{padding-left:24px;padding-right:24px}
+  .rg{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr 1fr}
+  .gg{grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,180px)}
+  .gi:nth-child(1){grid-column:1/3;grid-row:1/2}
+  .gi:nth-child(2){grid-column:1/2;grid-row:2/3}
+  .gi:nth-child(3){grid-column:2/3;grid-row:2/3}
+  .gi:nth-child(4){grid-column:1/2;grid-row:3/4}
+  .gi:nth-child(5){grid-column:2/3;grid-row:3/4}
+  .gi:nth-child(6){grid-column:1/3;grid-row:4/5}
+  .gi:nth-child(7),.gi:nth-child(8){display:none}
+  .revg{grid-template-columns:1fr}
+  .rev-top{flex-direction:column;align-items:flex-start;gap:24px}
+  .loc{grid-template-columns:1fr}
+  .lmap{min-height:40vw}
+  .ota{flex-direction:column;padding:48px 24px}
+  .ftop{grid-template-columns:1fr;gap:40px}
+  .fbot{flex-direction:column;align-items:flex-start}
+  .stats{padding:48px 24px}
+  .rooms-hd{flex-direction:column;align-items:flex-start;gap:24px}
+  .rooms{padding:80px 24px}
+  .cta{padding:80px 24px}
+  .cta-inf{flex-direction:column;gap:28px}
+  footer{padding:60px 24px 32px;overflow:hidden}
+}
+@media(max-width:560px){
+  .fg{grid-template-columns:1fr}
+  .hsb{display:none}
+  .hcta{flex-direction:column}
+  .avf{min-width:100%;width:100%}
+  .stats{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div id="cur"></div>
+
+<!-- DRAWER -->
+<div id="drawer">
+  <button class="dc" id="dc">✕ Tutup</button>
+  <nav>
+    <a href="#about" onclick="cd()">Tentang</a>
+    <a href="#rooms" onclick="cd()">Kamar</a>
+    <a href="#features" onclick="cd()">Fasilitas</a>
+    <a href="#gallery" onclick="cd()">Galeri</a>
+    <a href="#reviews" onclick="cd()">Ulasan</a>
+    <a href="#location" onclick="cd()">Lokasi</a>
+  </nav>
+  <div class="dca">
+    <a href="https://wa.me/6281333131600?text=Halo%20Omah%20Kampoeng,%20saya%20ingin%20reservasi" target="_blank" class="btn btn-primary">Reservasi via WhatsApp</a>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="nav">
+  <div class="nb">
+    <span class="n">Omah Kampoeng</span>
+    <span class="s2">Salatiga · Penginapan Butik</span>
+  </div>
+  <div class="nl-wrap">
+    <ul class="nl">
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#rooms">Kamar</a></li>
+      <li><a href="#features">Fasilitas</a></li>
+      <li><a href="#gallery">Galeri</a></li>
+      <li><a href="#reviews">Ulasan</a></li>
+      <li><a href="#location">Lokasi</a></li>
+      <li><a href="https://wa.me/6281333131600" target="_blank" class="nbk">Reservasi</a></li>
+    </ul>
+  </div>
+  <button class="ntog" id="nt" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hslides">
+    <div class="hslide act"></div>
+    <div class="hslide"></div>
+    <div class="hslide"></div>
+    <div class="hslide"></div>
+    <div class="hslide"></div>
+  </div>
+  <div class="hscrim"></div>
+  <div class="hgrain"></div>
+
+  <div class="hdots" id="hdots">
+    <div class="hdot act" data-i="0"></div>
+    <div class="hdot" data-i="1"></div>
+    <div class="hdot" data-i="2"></div>
+    <div class="hdot" data-i="3"></div>
+    <div class="hdot" data-i="4"></div>
+  </div>
+
+  <div class="hcnt">
+    <div class="htxt">
+      <div class="hey"><span class="ln"></span><span>Penginapan Butik Keluarga · Salatiga</span></div>
+      <h1 class="htit">Kehangatan<br><em>Omah Kampoeng</em><br><strong>untuk Anda</strong></h1>
+      <p class="hdesc">Nuansa kampung Jawa yang autentik, fasilitas modern lengkap, dan keramahan tulus di jantung Kota Salatiga.</p>
+      <div class="hcta">
+        <a href="https://wa.me/6281333131600?text=Halo%20Omah%20Kampoeng,%20saya%20ingin%20reservasi%20kamar" target="_blank" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Pesan via WhatsApp
+        </a>
+        <a href="#rooms" class="btn btn-outline">Lihat Kamar →</a>
+      </div>
+    </div>
+    <div class="hsb">
+      <div class="hrc"><div class="sc">4.9★</div><div class="vd">Luar Biasa</div><div class="src">807+ Ulasan Google</div></div>
+      <div class="hrc"><div class="sc">9.2</div><div class="vd">Istimewa</div><div class="src">Traveloka Score</div></div>
+    </div>
+  </div>
+
+  <div class="hscroll"><span class="hscroll-txt">Scroll</span><div class="hscroll-ln"></div></div>
+</section>
+
+<!-- AVAIL BAR -->
+<div class="avbar rv">
+  <div class="avf"><label>Check-in</label><div class="vl">14:00 WIB</div></div>
+  <div class="avf"><label>Check-out</label><div class="vl">12:00 WIB</div></div>
+  <div class="avf"><label>Mulai Dari</label><div class="vl">Rp 630.000 / malam</div></div>
+  <div class="avf"><label>Pembayaran</label><div class="vl">Cash · Transfer</div></div>
+  <a href="https://wa.me/6281333131600?text=Halo,%20saya%20ingin%20cek%20ketersediaan%20kamar" target="_blank" class="avbtn">Cek Ketersediaan</a>
+</div>
+
+<!-- TRUST -->
+<div class="trust">
+  <div class="titem"><span class="tico">✦</span><span class="ttxt">Google 4.9 · 807+ Ulasan</span></div>
+  <div class="titem"><span class="tico">✦</span><span class="ttxt">Traveloka 9.2 · Istimewa</span></div>
+  <div class="titem"><span class="tico">✦</span><span class="ttxt">Booking.com 8.5 · Sangat Baik</span></div>
+  <div class="titem"><span class="tico">✦</span><span class="ttxt">Keluarga & Non-Smoking</span></div>
+  <div class="titem"><span class="tico">✦</span><span class="ttxt">Dekat UKSW · Strategis</span></div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="avis">
+    <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1049165240034702108/original/24ccc3ff-117b-4ed9-8313-db9fad8b31c4.jpeg" alt="Interior Omah Kampoeng" class="aimg">
+    <div class="aov"></div>
+    <div class="astat rv"><div class="astat-n">807<sup style="font-size:.5em">+</sup></div><span class="astat-l">Ulasan Bintang Lima</span></div>
+  </div>
+  <div class="acnt">
+    <span class="lbl">Tentang Kami</span>
+    <h2 class="hd rv">Bukan Sekadar<br><em>Tempat Menginap</em></h2>
+    <p class="bd rv" style="margin-top:0;margin-bottom:18px">Omah Kampoeng adalah penginapan butik bergaya kampung Jawa yang hangat dan autentik di kawasan Sidorejo, Kota Salatiga. Kami menghadirkan pengalaman menginap yang <strong style="color:var(--ink);font-weight:500">benar-benar terasa seperti di rumah</strong> — bersih, nyaman, dan penuh perhatian.</p>
+    <p class="bd rv" style="margin-bottom:0">Setiap kamar dirancang dengan sentuhan etnik Jawa kontemporer berpadu fasilitas modern lengkap — dari Netflix hingga dapur mini. Tamu kami sering menyebut, <em>"Kayak di Bali."</em></p>
+    <div class="atags rv">
+      <span class="atag">Keluarga Friendly</span>
+      <span class="atag">Suasana Tenang</span>
+      <span class="atag">Dekat UKSW</span>
+      <span class="atag">Non-Smoking</span>
+      <span class="atag">Dapur Mini</span>
+      <span class="atag">Netflix</span>
+    </div>
+    <div style="margin-top:44px" class="rv">
+      <a href="https://wa.me/6281333131600" target="_blank" class="btn btn-ghost">Hubungi Kami</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="sitem rv"><div class="snum" data-target="807">0<span>+</span></div><span class="slbl">Ulasan Google</span></div>
+  <div class="sitem rv"><div class="snum">4.9<span>★</span></div><span class="slbl">Rating Rata-rata</span></div>
+  <div class="sitem rv"><div class="snum">9.2<span>/10</span></div><span class="slbl">Traveloka Score</span></div>
+  <div class="sitem rv"><div class="snum" data-target="100">0<span>%</span></div><span class="slbl">Respons WhatsApp</span></div>
+</div>
+
+<!-- ROOMS -->
+<section class="rooms" id="rooms">
+  <div class="rooms-hd">
+    <div><span class="lbl">Pilihan Kamar</span><h2 class="hd rv">Temukan Kamar<br><em>yang Sempurna</em></h2></div>
+    <a href="https://wa.me/6281333131600?text=Halo,%20saya%20ingin%20tanya%20ketersediaan%20kamar" target="_blank" class="btn btn-ghost rv">Cek Ketersediaan</a>
+  </div>
+  <div class="rg">
+    <div class="rc rv">
+      <div class="riw"><img src="standar.png" alt="Kamar Standar" loading="lazy"><span class="rbadge">Standar</span></div>
+      <div class="rbody">
+        <h3>Kamar Standar</h3>
+        <div class="ramen"><span class="ra">AC</span><span class="ra">TV Netflix</span><span class="ra">WiFi</span><span class="ra">Air Panas</span><span class="ra">Shower</span></div>
+        <div class="rdiv"></div>
+        <div class="rft">
+          <div class="rprice"><span class="from">Mulai dari</span><div class="amt">Rp 630.000</div><span class="ngt">per malam</span></div>
+          <a href="https://wa.me/6281333131600?text=Halo,%20saya%20ingin%20pesan%20Kamar%20Standar" target="_blank" class="rbook">Pesan →</a>
+        </div>
+      </div>
+    </div>
+    <div class="rc rv">
+      <div class="riw"><img src="keluarga.png" alt="Kamar Keluarga" loading="lazy"><span class="rbadge" style="background:var(--moss)">Keluarga</span></div>
+      <div class="rbody">
+        <h3>Kamar Keluarga</h3>
+        <div class="ramen"><span class="ra">AC</span><span class="ra">TV Netflix</span><span class="ra">Kulkas</span><span class="ra">Shower</span><span class="ra">Dispenser</span></div>
+        <div class="rdiv"></div>
+        <div class="rft">
+          <div class="rprice"><span class="from">Mulai dari</span><div class="amt">Rp 769.000</div><span class="ngt">per malam</span></div>
+          <a href="https://wa.me/6281333131600?text=Halo,%20saya%20ingin%20pesan%20Kamar%20Keluarga" target="_blank" class="rbook">Pesan →</a>
+        </div>
+      </div>
+    </div>
+    <div class="rc rv">
+      <div class="riw"><img src="deluxe.png" alt="Pavilion Suite" loading="lazy"><span class="rbadge" style="background:var(--gold)">Deluxe</span></div>
+      <div class="rbody">
+        <h3>Deluxe Double Room</h3>
+        <div class="ramen"><span class="ra">Ac</span><span class="ra">TV Netflix</span><span class="ra">Kulkas</span><span class="ra">Smart Doorlock</span><span class="ra">Welcome Snack</span></div>
+        <div class="rdiv"></div>
+        <div class="rft">
+          <div class="rprice"><span class="from">Mulai dari</span><div class="amt">Rp 900.000</div><span class="ngt">per malam</span></div>
+          <a href="https://wa.me/6281333131600?text=Halo,%20saya%20ingin%20pesan%20Pavilion%20Suite" target="_blank" class="rbook">Pesan →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="fi-intro">
+    <span class="lbl">Fasilitas Unggulan</span>
+    <h2 class="hd rv">Lengkap Seperti<br><em>Rumah Sendiri</em></h2>
+    <p class="bd rv">Setiap detail dirancang untuk kenyamanan maksimal — dari fasilitas kamar hingga layanan responsif kami.</p>
+  </div>
+  <div class="fg">
+    <div class="fitem rv"><div class="fico">❄️</div><h4>AC & Pendingin</h4><p>Pendingin ruangan di setiap kamar untuk kenyamanan optimal, terutama malam yang dingin khas Salatiga.</p></div>
+    <div class="fitem rv"><div class="fico">📺</div><h4>Smart TV Netflix</h4><p>Smart LED TV 43" dengan akses Netflix tersedia — hiburan premium untuk seluruh keluarga tanpa biaya tambahan.</p></div>
+    <div class="fitem rv"><div class="fico">🍳</div><h4>Dapur Mini Lengkap</h4><p>Kompor listrik, kulkas, peralatan masak, dan dispenser air panas-dingin tersedia di kamar untuk kenyamanan tamu.</p></div>
+    <div class="fitem rv"><div class="fico">🚿</div><h4>Air Panas 24 Jam</h4><p>Water heater dengan unit tersendiri — air panas siap kapan pun tanpa menunggu, termasuk dini hari.</p></div>
+    <div class="fitem rv"><div class="fico">📶</div><h4>WiFi Super Cepat</h4><p>Koneksi internet berkecepatan tinggi di seluruh area properti untuk tetap produktif dan terhubung.</p></div>
+    <div class="fitem rv"><div class="fico">🔐</div><h4>Smart Doorlock</h4><p>Kunci pintu pintar untuk keamanan optimal di kamar Pavilion. Check-in mandiri tersedia atas permintaan.</p></div>
+    <div class="fitem rv"><div class="fico">🎁</div><h4>Welcome Snack</h4><p>Setiap tamu disambut dengan welcome card di kasur dan snack selamat datang yang hangat dan thoughtful.</p></div>
+    <div class="fitem rv"><div class="fico">🧹</div><h4>Housekeeping Harian</h4><p>Kamar dibersihkan setiap hari hingga "bersih berkilau" — standar kebersihan yang kami jaga konsisten.</p></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gal" id="gallery">
+  <div class="gal-hd">
+    <span class="lbl">Galeri Foto</span>
+    <h2 class="hd rv">Lihat Sendiri<br><em>Keindahannya</em></h2>
+    <p class="bd">Foto-foto asli properti Omah Kampoeng langsung dari lokasi.</p>
+  </div>
+  <div class="gg">
+    <div class="gi" onclick="ol('https://a0.muscache.com/im/pictures/hosting/Hosting-1053104889369317532/original/e4308ed7-357f-4652-94aa-ca33bbbcf6cb.jpeg')"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1053104889369317532/original/e4308ed7-357f-4652-94aa-ca33bbbcf6cb.jpeg" alt="Omah Kampoeng" loading="lazy"></div>
+    <div class="gi" onclick="ol('https://a0.muscache.com/im/pictures/hosting/Hosting-1049165240034702108/original/24ccc3ff-117b-4ed9-8313-db9fad8b31c4.jpeg')"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1049165240034702108/original/24ccc3ff-117b-4ed9-8313-db9fad8b31c4.jpeg" alt="Interior" loading="lazy"></div>
+    <div class="gi" onclick="ol('https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA0OTE2NTI0MDAzNDcwMjEwOA%3D%3D/original/2d7ef162-3df6-4a0f-b03a-34d0c71e81b9.jpeg')"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA0OTE2NTI0MDAzNDcwMjEwOA%3D%3D/original/2d7ef162-3df6-4a0f-b03a-34d0c71e81b9.jpeg" alt="Fasilitas" loading="lazy"></div>
+    <div class="gi" onclick="ol('https://a0.muscache.com/im/pictures/hosting/Hosting-1053104889369317532/original/07b5a979-6ee5-43db-bcae-dc806f93cb86.jpeg')"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1053104889369317532/original/07b5a979-6ee5-43db-bcae-dc806f93cb86.jpeg" alt="Kamar tidur" loading="lazy"></div>
+    <div class="gi" onclick="ol('https://a0.muscache.com/im/pictures/hosting/Hosting-1053104889369317532/original/6042aef3-ef9f-4992-be3c-b95097f30d93.jpeg')"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1053104889369317532/original/6042aef3-ef9f-4992-be3c-b95097f30d93.jpeg" alt="Ruangan" loading="lazy"></div>
+    <div class="gi" onclick="ol('https://a0.muscache.com/im/pictures/hosting/Hosting-1053104889369317532/original/e4308ed7-357f-4652-94aa-ca33bbbcf6cb.jpeg')"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1053104889369317532/original/e4308ed7-357f-4652-94aa-ca33bbbcf6cb.jpeg" alt="Eksterior" loading="lazy"></div>
+    <div class="gi" onclick="ol('https://a0.muscache.com/im/pictures/hosting/Hosting-1049165240034702108/original/24ccc3ff-117b-4ed9-8313-db9fad8b31c4.jpeg')"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1049165240034702108/original/24ccc3ff-117b-4ed9-8313-db9fad8b31c4.jpeg" alt="Detail" loading="lazy"></div>
+    <div class="gi" onclick="ol('https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA0OTE2NTI0MDAzNDcwMjEwOA%3D%3D/original/2d7ef162-3df6-4a0f-b03a-34d0c71e81b9.jpeg')"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA0OTE2NTI0MDAzNDcwMjEwOA%3D%3D/original/2d7ef162-3df6-4a0f-b03a-34d0c71e81b9.jpeg" alt="Pavilion" loading="lazy"></div>
+  </div>
+  <div class="gcnt"><span>5 Foto Asli Properti</span><a href="https://www.airbnb.com/rooms/1053120199661185757" target="_blank">Lihat di Airbnb →</a></div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lb" onclick="cl()"><button class="lbc">✕ Tutup</button><img id="lbi" src="" alt="Gallery"></div>
+
+<!-- REVIEWS -->
+<section class="rev" id="reviews">
+  <div class="rev-top">
+    <div><span class="lbl">Kata Tamu Kami</span><h2 class="hd rv">Ulasan <em>Terpercaya</em></h2></div>
+    <div class="or rv"><div class="big">4.9</div><div class="stars">★★★★★</div><div class="cnt">807+ Ulasan Google</div></div>
+  </div>
+  <div class="revg">
+    <div class="rvc rv"><div class="rvs">★★★★★</div><div class="rvq">Kamar lengkap banget! Ada kulkas, dispenser dingin, kompor listrik, Netflix. Anak-anak sampai ga mau keluar kamar. Suasananya adem, tenang — kayak di Bali.</div><div class="rvm"><div class="rva">R</div><div><span class="rvname">Rahma S.</span><span class="rvsrc">Salatiga · 2024</span></div><span class="rvpl">Google</span></div></div>
+    <div class="rvc rv"><div class="rvs">★★★★★</div><div class="rvq">Highly recommended! Penginapan sederhana tapi lengkap dan homey. Stafnya sangat ramah, kamar dibersihkan setiap hari sampai bersih berkilau!</div><div class="rvm"><div class="rva">N</div><div><span class="rvname">N***l</span><span class="rvsrc">Traveloka · 9.1/10</span></div><span class="rvpl">Traveloka</span></div></div>
+    <div class="rvc rv"><div class="rvs">★★★★★</div><div class="rvq">Clean, cozy, excellent service, warm welcome, fast WiFi, Netflix, welcome snack. I love the fresh smell of the sheets and towels. Very comfortable!</div><div class="rvm"><div class="rva">M</div><div><span class="rvname">Maria L.</span><span class="rvsrc">Google Review</span></div><span class="rvpl">Google</span></div></div>
+    <div class="rvc rv"><div class="rvs">★★★★★</div><div class="rvq">Baru pertama kali booking langsung dikasih welcome card di kasur. Kamar lucu sesuai foto, staff fast response. Kamar mandinya luas banget!</div><div class="rvm"><div class="rva">D</div><div><span class="rvname">Diah D.</span><span class="rvsrc">Traveloka Review</span></div><span class="rvpl">Traveloka</span></div></div>
+    <div class="rvc rv"><div class="rvs">★★★★★</div><div class="rvq">Plus, there is a small kitchen to cook Indomie! Walaupun di pusat kota, suasananya tenang. Air panas bisa kapan pun. Pasti balik lagi!</div><div class="rvm"><div class="rva">A</div><div><span class="rvname">Ardi K.</span><span class="rvsrc">Google · Salatiga</span></div><span class="rvpl">Google</span></div></div>
+    <div class="rvc rv"><div class="rvs">★★★★★</div><div class="rvq">Although located in the city center, the atmosphere is peaceful. I will return again someday. Beautiful Omah Kampoeng, terima kasih!</div><div class="rvm"><div class="rva">B</div><div><span class="rvname">Budi P.</span><span class="rvsrc">Google Review</span></div><span class="rvpl">Google</span></div></div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="loc" id="location">
+  <div class="lmap">
+    <div class="mcw">
+      <span class="mpin">📍</span>
+      <a href="https://maps.google.com/?q=Omah+Kampoeng+Salatiga+Jl+Kemiri+II+No+25" target="_blank" class="btn btn-primary">Buka Google Maps</a>
+    </div>
+  </div>
+  <div class="linfo">
+    <span class="lbl">Lokasi</span>
+    <h2 class="hd rv">Strategis di<br><em>Jantung Salatiga</em></h2>
+    <p class="bd rv">Jl. Kemiri II No.25, Sidorejo, Kota Salatiga, Jawa Tengah 50711 — mudah dijangkau dari berbagai penjuru kota.</p>
+    <ul class="nbl">
+      <li class="nbi rv"><span class="nbn">UKSW Salatiga</span><span class="nbd">5 menit jalan kaki</span></li>
+      <li class="nbi rv"><span class="nbn">Pusat Kota Salatiga</span><span class="nbd">5 menit berkendara</span></li>
+      <li class="nbi rv"><span class="nbn">Saloka Theme Park</span><span class="nbd">12 menit berkendara</span></li>
+      <li class="nbi rv"><span class="nbn">Museum Kereta Api</span><span class="nbd">10 mil</span></li>
+      <li class="nbi rv"><span class="nbn">Gunung Merbabu</span><span class="nbd">15 mil</span></li>
+      <li class="nbi rv"><span class="nbn">Bandara Adi Soemarmo</span><span class="nbd">30 mil</span></li>
+    </ul>
+    <a href="tel:+6281333131600" class="btn btn-primary" style="width:fit-content">📞 +62 813-3313-1600</a>
+  </div>
+</section>
+
+<!-- OTA -->
+<div class="ota">
+  <div class="ota-l"><h3 class="hd">Tersedia di Platform Favorit Anda</h3><p class="bd">Pesan melalui OTA pilihan, atau langsung WhatsApp untuk harga terbaik.</p></div>
+  <div class="otal">
+    <span class="otai">Traveloka</span>
+    <span class="otai">Booking.com</span>
+    <span class="otai">Tiket.com</span>
+    <span class="otai">RedDoorz</span>
+    <span class="otai">Agoda</span>
+    <span class="otai">Airbnb</span>
+  </div>
+</div>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="cta-bg"></div>
+  <span class="lbl">Reservasi</span>
+  <h2 class="hd rv">Siap Menikmati<br><em>Omah Kampoeng?</em></h2>
+  <p class="bd rv">Hubungi kami langsung untuk harga terbaik, info ketersediaan, dan penawaran spesial.</p>
+  <div class="cta-acts">
+    <a href="https://wa.me/6281333131600?text=Halo%20Omah%20Kampoeng,%20saya%20ingin%20reservasi%20kamar" target="_blank" class="btn btn-primary" style="font-size:13px;padding:18px 44px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Pesan via WhatsApp
+    </a>
+    <a href="tel:+6281333131600" class="btn btn-outline" style="font-size:13px;padding:18px 44px">📞 Telepon Langsung</a>
+  </div>
+  <div class="cta-inf">
+    <div class="ci"><span class="ilbl">Alamat</span><div class="ival">Jl. Kemiri II No.25, Sidorejo</div></div>
+    <div class="ci"><span class="ilbl">Check-In</span><div class="ival">14:00 WIB</div></div>
+    <div class="ci"><span class="ilbl">Check-Out</span><div class="ival">12:00 WIB</div></div>
+    <div class="ci"><span class="ilbl">Pembayaran</span><div class="ival">Cash · Transfer</div></div>
+    <div class="ci"><span class="ilbl">WhatsApp</span><div class="ival">+62 813-3313-1600</div></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ftop">
+    <div class="fbr">
+      <span class="ln">Omah Kampoeng</span>
+      <span class="sb">Salatiga · Penginapan Butik & Keluarga</span>
+      <p>Penginapan butik bergaya kampung Jawa yang hangat, homey, dan terpercaya di jantung Kota Salatiga, Jawa Tengah.</p>
+      <div class="fcts">
+        <a href="tel:+6281333131600">📞 +62 813-3313-1600</a>
+        <a href="https://wa.me/6281333131600" target="_blank">💬 Chat via WhatsApp</a>
+        <a href="https://maps.google.com/?q=Omah+Kampoeng+Salatiga" target="_blank">📍 Jl. Kemiri II No.25, Sidorejo, Kota Salatiga 50711</a>
+      </div>
+    </div>
+    <div class="fcol"><h5>Navigasi</h5><a href="#about">Tentang Kami</a><a href="#rooms">Pilihan Kamar</a><a href="#features">Fasilitas</a><a href="#gallery">Galeri Foto</a><a href="#reviews">Ulasan Tamu</a><a href="#location">Lokasi</a></div>
+    <div class="fcol"><h5>Kamar</h5><a href="#">Kamar Standar</a><a href="#">Kamar Keluarga</a><a href="#">Pavilion Suite</a><a href="#">Info Harga</a></div>
+    <div class="fcol"><h5>Informasi</h5><a href="#">Check-in 14:00 WIB</a><a href="#">Check-out 12:00 WIB</a><a href="#">Non-Smoking</a><a href="#">Keluarga Friendly</a><a href="#">Kebijakan Tamu</a></div>
+  </div>
+  <div class="fbot">
+    <p>© 2025 Omah Kampoeng Salatiga. Semua hak dilindungi.</p>
+    <p>Google 4.9★ · Traveloka 9.2 · Booking.com 8.5</p>
+  </div>
+</footer>
+
+<!-- WA -->
+<a href="https://wa.me/6281333131600?text=Halo%20Omah%20Kampoeng,%20saya%20ingin%20tanya%20tentang%20kamar" target="_blank" class="wa">
+  <div class="watip">Chat WhatsApp</div>
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+/* CURSOR */
+const cur=document.getElementById('cur');
+document.addEventListener('mousemove',e=>{cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px'});
+document.querySelectorAll('a,button,.gi,.rc,.fitem,.rvc').forEach(el=>{
+  el.addEventListener('mouseenter',()=>cur.classList.add('x'));
+  el.addEventListener('mouseleave',()=>cur.classList.remove('x'));
+});
+
+/* HERO SLIDESHOW */
+const slides=document.querySelectorAll('.hslide'),dots=document.querySelectorAll('.hdot');
+let cur2=0,tmr;
+function goSlide(n){
+  slides[cur2].classList.remove('act');dots[cur2].classList.remove('act');
+  cur2=(n+slides.length)%slides.length;
+  slides[cur2].classList.add('act');dots[cur2].classList.add('act');
+}
+dots.forEach(d=>{d.addEventListener('click',()=>{clearInterval(tmr);goSlide(+d.dataset.i);startTimer()})});
+function startTimer(){tmr=setInterval(()=>goSlide(cur2+1),6000)}
+startTimer();
+
+/* NAV SCROLL */
+const nav2=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav2.classList.toggle('s',scrollY>60));
+
+/* DRAWER */
+const drw=document.getElementById('drawer'),nt=document.getElementById('nt'),dc2=document.getElementById('dc');
+nt.addEventListener('click',()=>{drw.classList.add('open');document.body.style.overflow='hidden'});
+dc2.addEventListener('click',()=>cd());
+function cd(){drw.classList.remove('open');document.body.style.overflow=''}
+
+/* LIGHTBOX */
+function ol(src){const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');lbi.src=src;lb.classList.add('open');document.body.style.overflow='hidden'}
+function cl(){document.getElementById('lb').classList.remove('open');document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')cl()});
+
+/* REVEAL */
+const ro=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const siblings=Array.from(e.target.parentElement?.children||[]);
+      const idx=siblings.indexOf(e.target);
+      setTimeout(()=>e.target.classList.add('vis'),idx*60);
+      ro.unobserve(e.target);
+    }
+  });
+},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>ro.observe(el));
+
+/* COUNTER */
+function animCtr(el,target){
+  let start=null;
+  const suffix=el.querySelector('span')?.textContent||'';
+  const textNode=el.firstChild;
+  const step=ts=>{
+    if(!start)start=ts;
+    const p=Math.min((ts-start)/1800,1);
+    const e2=1-Math.pow(1-p,3);
+    textNode.textContent=Math.floor(e2*target);
+    if(p<1)requestAnimationFrame(step);
+    else textNode.textContent=target;
+  };
+  requestAnimationFrame(step);
+}
+const co=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const t=+e.target.dataset.target;
+      if(t)animCtr(e.target,t);
+      co.unobserve(e.target);
+    }
+  });
+},{threshold:.5});
+document.querySelectorAll('[data-target]').forEach(el=>co.observe(el));
+</script>
+</body>
+</html>
